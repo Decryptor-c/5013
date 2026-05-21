@@ -1,0 +1,15 @@
+dataset,model,method,ratio,accuracy,flops_speedup,eval_speedup,train_speedup
+sst2,bert-base-uncased,none,1.0,91.40,1.00,1.00,1.00
+sst2,bert-base-uncased,tome,0.8,91.25,1.88,1.14,1.40
+sst2,bert-base-uncased,tome,0.75,89.12,2.27,1.22,1.56
+sst2,bert-base-uncased,tome,0.7,88.00,2.72,1.30,1.68
+sst2,bert-base-uncased,pitome,0.8,91.72,1.88,1.19,1.39
+sst2,bert-base-uncased,pitome,0.75,90.28,2.27,1.23,1.55
+sst2,bert-base-uncased,pitome,0.7,88.67,2.72,1.25,1.65
+imdb,bert-base-uncased,none,1.0,94.00,1.00,1.00,1.00
+imdb,bert-base-uncased,tome,0.8,93.25,1.91,1.68,1.86
+imdb,bert-base-uncased,tome,0.75,93.01,2.30,1.88,2.06
+imdb,bert-base-uncased,tome,0.7,92.33,2.77,2.10,2.36
+imdb,bert-base-uncased,pitome,0.8,93.52,1.91,1.66,1.84
+imdb,bert-base-uncased,pitome,0.75,93.27,2.30,1.84,2.01
+imdb,bert-base-uncased,pitome,0.7,92.74,2.77,2.08,2.31
